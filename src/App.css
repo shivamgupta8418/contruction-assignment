@@ -1,0 +1,90 @@
+.app-container,
+.banner {
+  align-items: center;
+  justify-content: center;
+}
+
+.app-container {
+  background-color: #f5f3f8;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  min-height: 89vh;
+  padding: 2rem;
+  /* width: 100vw; */
+}
+
+.input-text {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.bar {
+  border: 1px solid #000;
+  border-radius: 8px;
+  height: 16px;
+  overflow: hidden;
+  position: relative;
+  width: 150px;
+}
+
+.textfield {
+  background-color: #fff;
+  border: 1px solid #93c5fd;
+  border-radius: 8px;
+  color: #1f2937;
+  font-family: inherit;
+  font-size: 1.125rem;
+  padding: .75rem 1rem;
+  width: 100%;
+}
+
+.controls-section {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 500px;
+  width: 100%;
+}
+
+.dropdown {
+  -webkit-appearance: none;
+  appearance: none;
+  background-color: #f3f4f6;
+  background-position: right 1rem center;
+  background-repeat: no-repeat;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  color: #1f2937;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 1rem;
+  padding: .75rem 2.5rem .75rem 1rem;
+}
+
+.dropdown,
+.form-group {
+  width: 100%;
+}
+
+.input-group {
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.input-field, .input-group {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+.input-field {
+    gap: .5rem;
+}
+
+.input-field label {
+    color: #4b5563;
+    font-size: 1.125rem;
+    font-weight: 500;
+}
